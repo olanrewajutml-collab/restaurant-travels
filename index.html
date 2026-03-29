@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant & Travel Combined</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SINGLE NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">Tasty Travels</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#destinations">Destinations</a></li>
+        <li class="nav-item"><a class="nav-link" href="#tours">Tours</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO (RESTAURANT) -->
+<section id="home" class="hero">
+  <div>
+    <h1>Delicious Meals Await</h1>
+    <p>And unforgettable travel experiences</p>
+    <button class="btn btn-warning">Explore Now</button>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="container my-5">
+  <h2 class="text-center mb-4">Menu</h2>
+  <div class="row">
+    <div class="col-md-4">
+      <div class="card shadow">
+        <img src="./pasta.jpeg" class="card-img-top">
+        <div class="card-body">
+          <h5>Pizza</h5>
+          <p>Cheesy goodness</p>
+          <p>$12</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow">
+        <img src="./burger.avif" class="card-img-top">
+        <div class="card-body">
+          <h5>Burger</h5>
+          <p>Juicy delight</p>
+          <p>$10</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow">
+        <img src="./pasta.jpeg" class="card-img-top">
+        <div class="card-body">
+          <h5>Pasta</h5>
+          <p>Italian classic</p>
+          <p>$14</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="container my-5">
+  <div class="row align-items-center">
+    <div class="col-md-6">
+      <img src="./chef.avif" class="img-fluid rounded">
+    </div>
+    <div class="col-md-6">
+      <h2>About Us</h2>
+      <p>We combine fine dining with unforgettable travel experiences, giving you the best of both worlds.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TRAVEL HERO -->
+<section class="travel-hero">
+  <div>
+    <h1>Explore the World</h1>
+    <p>Discover amazing destinations</p>
+    <button class="btn btn-primary">Start Journey</button>
+  </div>
+</section>
+
+<!-- DESTINATIONS -->
+<section id="destinations" class="container my-5">
+  <h2 class="text-center mb-4">Destinations</h2>
+  <div class="row">
+    <div class="col-md-4">
+      <div class="card shadow">
+        <img src="./beach.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5>Beach</h5>
+          <p>Relax by the sea</p>
+          <button class="btn btn-outline-primary">Learn More</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow">
+        <img src="./mountains.avif" class="card-img-top">
+        <div class="card-body">
+          <h5>Mountains</h5>
+          <p>Adventure awaits</p>
+          <button class="btn btn-outline-primary">Learn More</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow">
+        <img src="./city.webp" class="card-img-top">
+        <div class="card-body">
+          <h5>City</h5>
+          <p>Urban exploration</p>
+          <button class="btn btn-outline-primary">Learn More</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOURS -->
+<section id="tours" class="container my-5">
+  <h2 class="text-center mb-4">Tours</h2>
+  <div class="accordion" id="tourAccordion">
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#tour1">Beach Tour</button>
+      </h2>
+      <div id="tour1" class="accordion-collapse collapse show">
+        <div class="accordion-body">Enjoy sunny beaches. <a href="#">View Details</a></div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#tour2">Mountain Tour</button>
+      </h2>
+      <div id="tour2" class="accordion-collapse collapse">
+        <div class="accordion-body">Explore mountains. <a href="#">View Details</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="container my-5">
+  <h2 class="text-center mb-4">Contact</h2>
+  <form>
+    <div class="mb-3"><input type="text" class="form-control" placeholder="Name"></div>
+    <div class="mb-3"><input type="email" class="form-control" placeholder="Email"></div>
+    <div class="mb-3"><textarea class="form-control" placeholder="Message"></textarea></div>
+    <button class="btn btn-dark">Submit</button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Tasty Travels</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

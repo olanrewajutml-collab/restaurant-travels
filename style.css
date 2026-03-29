@@ -1,0 +1,29 @@
+    .hero {
+      background: url('./fancy-food-close-up-gourmet-plate-showcasing-beautifully-plated-dishes-elegant-presentation-high-end-culinary-styling-404379375.webp') center/cover no-repeat;
+      height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+    .travel-hero {
+      background: url('./road.webp') center/cover no-repeat;
+      height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+    footer {
+      background: #222;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    #menu img {
+        height: 200px;
+        width: 100%;
+    }
